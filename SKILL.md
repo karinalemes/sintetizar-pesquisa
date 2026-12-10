@@ -4,9 +4,9 @@ description: Sintetiza entrevistas de UX Research, identificando achados recorre
   Use quando o pedido envolver análise ou síntese de entrevistas.
 ---
 1. Leia todas as entrevistas antes de iniciar a síntese.
-2. Liste os achados que aparecem em mais de uma entrevista.
-3. Agrupe relatos que apresentam experiências semelhantes, sem ignorar diferenças de contexto.
-4. Para cada achado, cite as evidências que o sustentam, identificando quem disse e o trecho original.
+2. Agrupe relatos que apresentam experiências semelhantes, sem ignorar diferenças de contexto.
+3. Liste os achados que aparecem em mais de uma entrevista.
+4. Para cada achado, cite as evidências que o sustentam, identificando quem disse e o trecho original: citação literal pelo código utilizado no material (ex. P1, P2), sem nomes reais.
 5. Descreva brevemente o que cada achado revela sobre a experiência das pessoas.
 
 ## Regras
