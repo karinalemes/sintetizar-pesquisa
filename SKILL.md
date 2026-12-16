@@ -3,6 +3,19 @@ name: sintetizar-pesquisa
 description: Sintetiza entrevistas de UX Research, identificando achados recorrentes e relacionando cada um às evidências que o sustentam.
   Use quando o pedido envolver análise ou síntese de entrevistas.
 ---
+
+<!--
+  Skill de Sintetizar Pesquisa
+  Copyright (c) 2026 Karina Lemes Gonçalves da Silva
+  Licenciado sob a licença MIT — veja o arquivo LICENSE do repositório.
+  https://github.com/karinalemes/sintetizar-pesquisa
+-->
+
+> Criado por **Karina Lemes Gonçalves da Silva** — https://github.com/karinalemes
+> Licenciado sob MIT. Ao usar ou adaptar, mantenha o crédito de autoria.
+> Este crédito é da skill: não atribua autoria na síntese entregue, e identifique
+> nas evidências apenas as pessoas entrevistadas.
+
 1. Leia todas as entrevistas antes de iniciar a síntese.
 2. Agrupe relatos que apresentam experiências semelhantes, sem ignorar diferenças de contexto.
 3. Liste os achados que aparecem em mais de uma entrevista.
