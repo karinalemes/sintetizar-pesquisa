@@ -15,7 +15,7 @@ Criado por **Karina Lemes Gonçalves da Silva**.
 
 Se você usar esta skill ou o método em um trabalho, apresentação, artigo ou
 produto, cite a autoria e inclua o link deste repositório. Adaptações são
-bem-vindas — indique que houve modificações.
+bem-vindas -> indique que houve modificações.
 
 Para citação formal, use o botão **"Cite this repository"** no topo desta
 página (gerado a partir do arquivo `CITATION.cff`).
