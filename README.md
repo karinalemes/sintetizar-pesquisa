@@ -11,7 +11,7 @@ original e quem disse.
 Criado por **Karina Lemes Gonçalves da Silva**.
 
 - GitHub: https://github.com/karinalemes
-- LinkedIn: https://linkedin.com/in/SEU-PERFIL
+- LinkedIn: https://www.linkedin.com/in/karinaa-silva/
 
 Se você usar esta skill ou o método em um trabalho, apresentação, artigo ou
 produto, cite a autoria e inclua o link deste repositório. Adaptações são
