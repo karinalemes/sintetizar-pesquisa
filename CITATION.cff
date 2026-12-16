@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: Skill de Sintetizar Pesquisa
+message: Se você usar esta skill, por favor cite a autoria conforme abaixo.
+type: software
+authors:
+  - family-names: Lemes Gonçalves da Silva
+    given-names: Karina
+repository-code: 'https://github.com/karinalemes/sintetizar-pesquisa'
+url: 'https://github.com/karinalemes/sintetizar-pesquisa'
+abstract: >-
+  Síntese de entrevistas de UX Research, com identificação de achados
+  recorrentes e vínculo de cada achado às evidências que o sustentam.
+keywords:
+  - ux
+  - ux-research
+  - sintese-de-pesquisa
+  - entrevistas
+  - pesquisa-qualitativa
+license: MIT
